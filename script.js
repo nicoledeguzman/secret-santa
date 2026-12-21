@@ -146,31 +146,34 @@ function handleKeypress(e, input, output)
 ...
 
 QUESTION ONE: What is your middle name?`
-    
+  
       // QUESTION TWO
       case 'ray':
         return `Perfect. Three questions left.
 
-QUESTION TWO: On what day of Christmas did my true love give me geese laying eggs?`
+QUESTION TWO: How many nieces do you have?`
       
       // QUESTION THREE
+      case '3':
+      case 'three':
+        return `Perfect. Two questions left.
+
+QUESTION THREE: On what day of Christmas did my 
+true love give me geese laying eggs?`
+
+      // QUESTION FOUR
       case '6th':
       case '6':
       case 'six':
       case 'sixth':
-        return `Perfect. Two questions left.
-
-QUESTION THREE: What ethnicity of girls did Rose ask Jack to draw her like?`
-
-      // QUESTION FOUR
-      case 'french':
-      case 'france':
         return `Wow ang galing. One question left.
 
-FINAL QUESTION: `
+FINAL QUESTION: What ethnicity of girls did Rose 
+ask Jack to draw her like?`
 
       // QUESTION FIVE
-      case '4':
+      case 'french':
+      case 'france':
         return `Hahahahahaha.
 Hahahahahaha.
 Hahahahahaha.
@@ -289,7 +292,8 @@ Congratulations, here is your present!
    
 Are you ready to begin now? (yes/no)`
       case 'help':
-        return `Enter your response or a command here and something will output.
+        return `Enter your response or a command here and 
+something will output.
   Valid commands are:
    help - this help text
    clear - clear the screen
