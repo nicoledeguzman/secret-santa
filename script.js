@@ -151,8 +151,8 @@ QUESTION ONE: What is your middle name?`
       case 'ray':
         return `That must be correct. Three questions left.
 
-QUESTION TWO: What is the middle name of your
-eldest niece?`
+QUESTION TWO: What is the middle name of 
+your eldest niece?`
       
       // QUESTION THREE
       case 'marie':
@@ -284,7 +284,8 @@ Merry Christmas, here is your present!
         return 'Nope.'
 
       case 'no':
-        return `Enter your response or a command here and something will output.
+        return `Enter your response or a command here and 
+something will output.
   Valid commands are:
    help - this help text
    clear - clear the screen
