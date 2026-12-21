@@ -145,25 +145,29 @@ function handleKeypress(e, input, output)
 ...
 ...
 
-QUESTION ONE: `
+QUESTION ONE: What is your middle name?`
     
       // QUESTION TWO
-      case '1':
+      case 'ray':
         return `Perfect. Three questions left.
 
-QUESTION TWO:`
+QUESTION TWO: On what day of Christmas did my true love give me geese laying eggs?`
       
       // QUESTION THREE
-      case '2':
+      case '6th':
+      case '6':
+      case 'six':
+      case 'sixth':
         return `Perfect. Two questions left.
 
-QUESTION THREE:`
+QUESTION THREE: What ethnicity of girls did Rose ask Jack to draw her like?`
 
       // QUESTION FOUR
-      case '3':
-        return `Waow ang galing. One question left.
+      case 'french':
+      case 'france':
+        return `Wow ang galing. One question left.
 
-FINAL QUESTION:`
+FINAL QUESTION: `
 
       // QUESTION FIVE
       case '4':
@@ -277,16 +281,19 @@ Congratulations, here is your present!
         return 'Nope.'
 
       case 'no':
-      case 'help':
-        return `Enter your response or a command here and something will be output.
+        return `Enter your response or a command here and something will output.
   Valid commands are:
    help - this help text
    clear - clear the screen
    test - display a test message.
-All answers are single-word responses or numbers.
-Good luck. :)
-  
-Are you ready?`
+   
+Are you ready to begin now? (yes/no)`
+      case 'help':
+        return `Enter your response or a command here and something will output.
+  Valid commands are:
+   help - this help text
+   clear - clear the screen
+   test - display a test message.`
 
       default:
         return 'Unknown command'
@@ -314,7 +321,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   await wait(1000)
   await writeText(asciiText, asciiArt)
   await wait(500)
-  await writeText(instructions, `Are you ready? (y/n) Enter 'help' to see a list of commands.`)
+  await writeText(instructions, `Are you ready to begin? (yes/no)`)
   prompt.prepend('>')
   cursor.innerHTML = '_'
   
