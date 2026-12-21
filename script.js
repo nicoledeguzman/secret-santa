@@ -149,17 +149,17 @@ QUESTION ONE: What is your middle name?`
   
       // QUESTION TWO
       case 'ray':
-        return `Perfect. Three questions left.
+        return `That must be correct. Three questions left.
 
-QUESTION TWO: How many nieces do you have?`
+QUESTION TWO: What is the middle name of your
+eldest niece?`
       
       // QUESTION THREE
-      case '3':
-      case 'three':
-        return `Perfect. Two questions left.
+      case 'marie':
+        return `Yes, it is. Two questions left.
 
-QUESTION THREE: On what day of Christmas did my 
-true love give me geese laying eggs?`
+QUESTION THREE: On what day of Christmas did 
+my true love give me geese laying eggs?`
 
       // QUESTION FOUR
       case '6th':
@@ -168,8 +168,8 @@ true love give me geese laying eggs?`
       case 'sixth':
         return `Wow ang galing. One question left.
 
-FINAL QUESTION: What ethnicity of girls did Rose 
-ask Jack to draw her like?`
+FINAL QUESTION: What ethnicity of girls did 
+Rose ask Jack to draw her like?`
 
       // QUESTION FIVE
       case 'french':
@@ -251,9 +251,9 @@ FINAL QUESTION: Who is your secret santa?`
         tapAnywhere.style.display = 'none'
         output.innerHTML += `It was that easy to guess?
         
-Congratulations, here is your present!
+Merry Christmas, here is your present!
 
-<a href="https://nicoledeguzman.github.io/secret-santa/">Click Me!</a>`
+<a href="https://youtu.be/Aq5WXmQQooo?si=m2hc04BHg4F8so00">Click Me!</a>`
         return ''
 
 
